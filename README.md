@@ -68,6 +68,11 @@ VITE_API_URL=http://localhost:5000/api
 - **Frontend:** React, Vite, TypeScript, Tailwind, TanStack Query, Zustand, React Hook Form, Zod, Recharts
 - **Backend:** Node.js, Express, TypeScript, Prisma, PostgreSQL, JWT, bcrypt
 - **Deploy:** Railway
+<img width="1890" height="885" alt="image" src="https://github.com/user-attachments/assets/67b4d2e5-4a24-419d-9555-4de9bad5a0ac" />
+<img width="1905" height="891" alt="image" src="https://github.com/user-attachments/assets/54bf4647-38b4-49c4-92bc-a20e40961c40" />
+<img width="1899" height="879" alt="image" src="https://github.com/user-attachments/assets/6f72b93e-2a46-4f16-aafd-16d554b6a268" />
+
+
 
 ## API Endpoints
 
